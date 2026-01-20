@@ -67,16 +67,16 @@
 
 ```mermaid
 graph TD;
-    A[💡 灵感涌现] -->|开始编码| B(🔥 疯狂输出 Rust/Go);
+    A[💡 灵感涌现] -->|开始编码| B(🔥 疯狂输出<br>Rust/Go);
     B -->|编译| C{编译通过?};
     C -->|No| D[🤬 怒拍键盘];
-    D -->|寻求安慰| E[🐱 撸海绵 5 分钟];
+    D -->|寻求安慰| E[🐱 撸海绵<br>5 分钟];
     E -->|冷静| B;
     C -->|Yes| F{性能达标?};
-    F -->|No| G[🔨 重构热点代码];
+    F -->|No| G[🔨 重构<br>热点代码];
     G --> B;
     F -->|Yes| H[🚀 部署上线];
-    H --> I[🎉 给海绵开罐头];
+    H --> I[🎉 给海绵<br>开罐头];
 ```
 
 
@@ -338,7 +338,7 @@ graph TD;
     <a href="https://doc.rust-lang.org/book/"><img src="https://img.shields.io/badge/The_Rust_Book-Bible-black?style=flat-square"></a>
     <br><br>
     
-    <!-- 路线图 Checklist -->
+<!-- 路线图 Checklist -->
 <table border="0" align="center" width="60%">
 <tr>
 <td align="left">
